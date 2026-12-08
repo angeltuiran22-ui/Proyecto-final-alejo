@@ -1,0 +1,179 @@
+* { box-sizing: border-box; }
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #24282b;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.encabezado{
+    background-color: #24282b;
+    height: 100px;
+    border-bottom: 5px solid #1293d4;
+}
+
+.encabezado-flex{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo{
+    font-size: 32px;
+    font-weight: bold;
+    color:#ffffff;
+    text-decoration: none;
+   
+}
+
+.titulo .azul{
+    color: #1293d4;
+}
+
+.navegacion{
+    display: flex;
+    gap: 40px;
+    
+}
+
+.navegacion a {
+    font-size: 1rem;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.navegacion a.activo {
+  color: #1293d4;
+  font-weight: bold;
+}
+
+
+.navegacion a:hover {
+  color: #1293d4;
+}
+
+.hero{
+    height: 400px;
+    background-image: linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)), url("img/cabecera.jpg");
+    background-size: cover;
+    background-position:center;
+   color: #ffffff;
+}
+
+.hero-flex{
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+gap:16px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 20px;
+  font-weight: normal;
+  max-width: 760px;
+  margin: 0;
+}
+
+.boletin{
+    background-color: #24282b;
+    color: #ffffff;
+    padding: 25px 0;
+}
+
+.boletin-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boletin h2{
+    font-size: 22px;
+    margin: 0;
+}
+
+.formulario-boletin{
+    display: flex;
+    gap: 6px;
+}
+
+.formulario-boletin input{
+    width:260px;
+    height: 38px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    padding: 0 10px;
+    font-size: 14px;
+}
+
+.formulario-boletin .boton{
+    background-color: #e8491d;
+    color: #ffffff;
+    padding: 0 20px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.lenguajes{
+    padding: 30px 0 45px 0;
+}
+
+.lenguajes-flex{
+    display: flex;
+    gap: 40px;
+}
+.caja{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    text-align: center;
+}
+
+.caja img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+.caja h3{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 18px 0;
+}
+.caja p {
+    font-size: 16px;
+    margin: 0;
+}
+
+
+footer {
+  background-color: #1293d4;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 0;
+  font-size: 15px;
+}
+
+footer p {
+  margin: 0;
+}
