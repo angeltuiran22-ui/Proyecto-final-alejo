@@ -42,7 +42,7 @@ body{
 .navegacion{
     display: flex;
     gap: 40px;
-    
+
 }
 
 .navegacion a {
@@ -145,7 +145,6 @@ gap:16px;
     flex: 1;
     display: flex;
     flex-direction: column;
-    
     align-items: center;
     text-align: center;
 }
@@ -176,4 +175,65 @@ footer {
 
 footer p {
   margin: 0;
+}
+
+/* Servicios html */
+
+.principal{
+    padding: 35px 0 50px 0;
+}
+
+.contenido-principal{
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+.columna-derecha{
+    flex: 1;
+}
+.columna-izquierda{
+    flex: 2;
+}
+
+.titulo-seccion {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+}
+
+
+
+.tarjeta-servicio{
+    width: 100%;
+    padding: 25px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;    
+    background-color: #e6e6e6;
+
+}
+.tarjeta-servicio h3{
+    font-size: 18px;
+    margin: 0 0 12px 0;
+}
+
+.tarjeta-servicio p {
+    font-size: 15px;
+    margin: 0 0 10px 0;
+}
+
+.recuadro-oscuro{
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 25px 20px;
+    
+}
+
+.recuadro-oscuro h3{
+    font-size: 18px;
+    margin: 0 0 15px 0;
+    
+}
+.recuadro-oscuro p{
+    font-size: 15px;
+    margin: 0;
 }
